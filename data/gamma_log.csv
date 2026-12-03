@@ -229,3 +229,4 @@ id,date,time_et,session,instrument,regime,net_gex,unit,gamma_flip,call_wall,put_
 228,2026-11-27,16:00,Close,QQQ,Negative,-0.92,$B/1%,653.39,651,650,651.03,GEXBoard,
 229,2026-11-30,15:59,Close,SPX,Negative,-10.05,$B/1%,7429,7400,7000,7345,ZeroGEX,After-close snapshot; page marked data temporarily delayed
 230,2026-12-01,15:59,Close,SPX,Negative,-1.37,$B/1%,7416,7500,7400,7404,ZeroGEX,After-close snapshot; page marked data temporarily delayed
+231,2026-12-03,15:59,Close,SPX,Negative,-8.95,$B/1%,7441,7400,7350,7406,ZeroGEX,After-close snapshot
