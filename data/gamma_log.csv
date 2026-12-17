@@ -233,3 +233,8 @@ id,date,time_et,session,instrument,regime,net_gex,unit,gamma_flip,call_wall,put_
 232,2026-12-04,15:59,Close,SPX,Negative,-25.6,$B/1%,7452,7400,7000,7297,ZeroGEX,After-close snapshot; page marked data temporarily delayed
 233,2026-12-04,18:15,Close,SPY,Negative,-2.38,$B/1%,739.66,740,715,723.45,ZeroGEX,After-close snapshot
 234,2026-12-04,18:15,Close,QQQ,Negative,-0.5819,$B/1%,671.89,680,650,647.24,ZeroGEX,After-close snapshot
+235,2026-12-16,15:59,Close,NQ,Negative,-0.6281,$B/1%,27495,26862,26256,26749,ZeroGEX,After-close snapshot; page marked data temporarily delayed
+236,2026-12-16,15:59,Close,SPX,Negative,-41.55,$B/1%,7244,7000,6900,6974,ZeroGEX,After-close snapshot; page marked data temporarily delayed
+237,2026-12-16,18:15,Close,SPY,Negative,-3.43,$B/1%,733.22,700,695,696.35,ZeroGEX,After-close snapshot
+238,2026-12-16,15:59,Close,NDX,Negative,-0.6281,$B/1%,27228,26600,26000,26253,ZeroGEX,After-close snapshot; page marked data temporarily delayed
+239,2026-12-16,18:15,Close,QQQ,Negative,-1.5,$B/1%,652.66,650,630,641.09,ZeroGEX,After-close snapshot
